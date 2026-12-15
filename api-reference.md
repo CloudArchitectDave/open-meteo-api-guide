@@ -25,12 +25,12 @@ No API key is required for non-commercial use.
 
 The response is JSON. This guide uses these fields:
 
-| Field                          | Description                                                                                                   |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------- |
-| `latitude` and `longitude`     | Coordinates for the weather grid cell used. They may differ slightly from the requested coordinates.          |
-| `current.time`                 | The date and time associated with the current data.                                                           |
-| `current.interval`             | The interval, in seconds, used to calculate backward-looking sums or averages.                                |
-| `current.temperature_2m`       | Air temperature at 2 meters above ground. The value uses the unit selected by `current_units.temperature_2m`. |
-| `current_units.temperature_2m` | The unit used for `current.temperature_2m`, such as `°F`.                                                     |
+| Field                          | Description                                                                                                        |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| `latitude` and `longitude`     | Coordinates for the center of the weather grid cell used. They may differ slightly from the requested coordinates. |
+| `current.time`                 | The date and time associated with the current data.                                                                |
+| `current.interval`             | The interval, in seconds, used to calculate backward-looking sums or averages.                                     |
+| `current.temperature_2m`       | Air temperature at 2 meters above ground. The value uses the unit selected by `current_units.temperature_2m`.      |
+| `current_units.temperature_2m` | The unit used for `current.temperature_2m`, such as `°F`.                                                          |
 
 The actual response includes other fields. The exact time and temperature change with the request and location.
